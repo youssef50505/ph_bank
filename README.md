@@ -1,6 +1,6 @@
 <div align="center">
 
-# Physics Question Bank — Grade 11, Second Term
+# Physics Question Bank · Grade 11, Second Term
 
 **Seventy-one questions on electricity with the answer under each one, and an Arabic translation beside most of them. One HTML file, no dependencies.**
 
@@ -15,8 +15,8 @@
 
 A study sheet for the Grade 11 physics curriculum, second term 2026, covering two chapters:
 
-- **Static Electricity** — electric charge, Coulomb's law, electric field, potential, capacitors
-- **Dynamic Electricity** — current, resistance, Ohm's law, series and parallel circuits, power
+- **Static Electricity** · electric charge, Coulomb's law, electric field, potential, capacitors
+- **Dynamic Electricity** · current, resistance, Ohm's law, series and parallel circuits, power
 
 Each question card holds the question, the answer, and (for 46 of the 71) the Arabic translation of the answer. The questions are in English, which is how they are asked in the exam, with the Arabic there so the meaning is never lost.
 
