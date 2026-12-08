@@ -8,8 +8,6 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-<img src="docs/screenshots/home.png" alt="Physics Question Bank: the Static Electricity chapter with a question, its answer and the Arabic translation" width="860">
-
 </div>
 
 ## What is this?
@@ -21,7 +19,15 @@ A study sheet for the Grade 11 physics curriculum, second term 2026, covering tw
 
 Every question carries its answer, and 46 of them also carry an Arabic translation. There is no JavaScript, no font download and no external request: the page is one file with its CSS inline, so it opens from a USB stick, a phone, or any static host.
 
+## Screenshots
+
+<img src="docs/screenshots/home.png" alt="Physics Question Bank: the Static Electricity chapter with a question, its answer and the Arabic translation" width="860">
+
+*Desktop at 1350x900: the Static Electricity chapter, every answer followed by its Arabic translation.*
+
 <img src="docs/screenshots/mobile.png" alt="The same page on a phone" width="280">
+
+*Mobile at 390x844: the same questions, with no horizontal scrolling.*
 
 ## Running it
 
